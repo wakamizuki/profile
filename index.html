@@ -49,8 +49,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .wrap {
   max-width: 1240px;
   margin: 0 auto;
-  padding-left: calc(max(16px, env(safe-area-inset-left, 0px)) + var(--side));
-  padding-right: calc(max(16px, env(safe-area-inset-right, 0px)) + var(--side));
+  padding-left: max(env(safe-area-inset-left, 0px), clamp(14px, 7.5vw - 16px, 80px));
+  padding-right: max(env(safe-area-inset-right, 0px), clamp(14px, 7.5vw - 16px, 80px));
 }
 
 a { color: var(--accent); text-underline-offset: 3px; }
